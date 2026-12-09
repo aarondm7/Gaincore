@@ -1,7 +1,17 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
 }
+
+// Lee las variables de .env.local (archivo local, no versionado en Git)
+val envFile = rootProject.file(".env.local")
+val envProps = Properties().apply {
+    if (envFile.exists()) envFile.inputStream().use { load(it) }
+}
+
+fun envValue(name: String): String = envProps.getProperty(name, "")
 
 android {
     namespace = "com.aarondm.gaincore"
@@ -17,6 +27,8 @@ android {
         versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        buildConfigField("String", "API_BASE_URL", "\"${envValue("API_BASE_URL")}\"")
+        buildConfigField("String", "API_KEY", "\"${envValue("API_KEY")}\"")
     }
 
     buildTypes {
@@ -33,6 +45,7 @@ android {
     }
     buildFeatures {
         compose = true
+        buildConfig = true
     }
 }
 
