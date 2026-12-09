@@ -3,6 +3,7 @@ import java.util.Properties
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.spotless)
 }
 
 // Lee las variables de .env.local (archivo local, no versionado en Git)
@@ -46,6 +47,17 @@ android {
     buildFeatures {
         compose = true
         buildConfig = true
+    }
+}
+
+spotless {
+    kotlin {
+        target("src/**/*.kt")
+        ktlint()
+    }
+    kotlinGradle {
+        target("*.kts")
+        ktlint()
     }
 }
 
