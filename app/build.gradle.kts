@@ -6,6 +6,10 @@ plugins {
     alias(libs.plugins.spotless)
 }
 
+dependencyLocking {
+    lockAllConfigurations()
+}
+
 // Lee las variables de .env.local (archivo local, no versionado en Git)
 val envFile = rootProject.file(".env.local")
 val envProps = Properties().apply {
