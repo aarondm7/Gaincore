@@ -1,15 +1,28 @@
+# --- Gradle y compilación ---
+.gradle/
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+git status
+# --- Artefactos generados (se publican aparte, Actividad 4) ---
+*.apk
+*.aab
+
+# --- IDE (configuración personal de cada equipo) ---
+/.idea/
 *.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
 .DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+
+# --- Configuración local y secretos ---
 local.properties
+.env
+.env.local
+
+# --- Claves de firma ---
+*.jks
+*.keystore
+
+# --- Logs ---
+*.log
