@@ -281,12 +281,6 @@ La Actividad 1 entrega el esqueleto navegable de la app:
 - **Tema global** (colores verdes, tipografía y espaciado) definido en un único lugar, `core/ui/theme`.
 - **Componentes reutilizables:** `GaincoreTopBar` y `RoutineCard`.
 
-<!-- Capturas: añade tus imágenes en img/ y descomenta las líneas.
-| Inicio | Rutinas | Acerca de |
-|---|---|---|
-| ![Inicio](img/inicio.png) | ![Rutinas](img/rutinas.png) | ![Acerca de](img/acerca.png) |
--->
-
 ## 12. Control de versiones
 
 Los cambios se han subido con **commits progresivos** y mensajes descriptivos siguiendo la convención *Conventional Commits* (`feat`, `fix`, `docs`, `build`, `style`, `chore`). Ejemplos:
