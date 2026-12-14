@@ -5,7 +5,6 @@
 .externalNativeBuild/
 .cxx/
 .kotlin/
-git status
 # --- Artefactos generados (se publican aparte, Actividad 4) ---
 *.apk
 *.aab
