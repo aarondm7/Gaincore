@@ -19,7 +19,7 @@ fun RoutineCard(title: String, subtitle: String, modifier: Modifier = Modifier) 
     Card(
         modifier = modifier.fillMaxWidth(),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-        elevation = CardDefaults.cardElevation(defaultElevation = 2.dp),
+        elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
     ) {
         Column(modifier = Modifier.padding(Spacing.md)) {
             Text(text = title, style = MaterialTheme.typography.titleMedium)
@@ -27,7 +27,7 @@ fun RoutineCard(title: String, subtitle: String, modifier: Modifier = Modifier) 
             Text(
                 text = subtitle,
                 style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
             )
         }
     }

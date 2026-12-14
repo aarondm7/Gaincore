@@ -15,8 +15,8 @@ fun GaincoreTopBar(title: String, modifier: Modifier = Modifier) {
         title = { Text(text = title, style = MaterialTheme.typography.titleMedium) },
         colors = TopAppBarDefaults.topAppBarColors(
             containerColor = MaterialTheme.colorScheme.primary,
-            titleContentColor = MaterialTheme.colorScheme.onPrimary,
+            titleContentColor = MaterialTheme.colorScheme.onPrimary
         ),
-        modifier = modifier,
+        modifier = modifier
     )
 }

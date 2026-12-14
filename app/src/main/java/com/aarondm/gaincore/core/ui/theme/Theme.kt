@@ -13,7 +13,7 @@ private val GaincoreColorScheme = lightColorScheme(
     background = LightBackground,
     surface = LightSurface,
     onBackground = LightOnSurface,
-    onSurface = LightOnSurface,
+    onSurface = LightOnSurface
 )
 
 @Composable
@@ -21,6 +21,6 @@ fun GaincoreTheme(content: @Composable () -> Unit) {
     MaterialTheme(
         colorScheme = GaincoreColorScheme,
         typography = Typography,
-        content = content,
+        content = content
     )
 }
